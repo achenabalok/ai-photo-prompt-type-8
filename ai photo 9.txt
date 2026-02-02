@@ -1,0 +1,7 @@
+{
+  "prompt": "Create breathtaking wallpapers showcasing impressive natural landscapes, featuring elements like majestic mountains, serene lakes, lush forests, and vibrant sunsets",
+  "style": "landscape photography",
+  "resolution": "4K",
+  "colors": ["blue", "green", "orange", "purple"],
+  "elements": ["mountains", "lakes", "forests", "sunsets", "waterfalls"]
+}
